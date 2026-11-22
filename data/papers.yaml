@@ -1186,8 +1186,7 @@
   added: '2026-10-03'
 
 - id: kirin2026-operational-proto-introspection
-  title: 'Operational Proto-Introspection in Looped Language Models: Process-Quality Taps, Executable Branching,
-    and the Readout-Control Boundary'
+  title: 'Operational Proto-Introspection in Looped Language Models: Reading Correctness Before the Answer'
   authors: [Jan Kirin]
   date: '2026-07-20'
   venue: arXiv
@@ -2294,7 +2293,7 @@
   title: A Mechanistic Analysis of Looped Reasoning Language Models
   authors: [Hugh Blayney, Álvaro Arroyo, Johan Obando-Ceron, Pablo Samuel Castro, Aaron Courville, et al.]
   date: '2026-04-13'
-  venue: arXiv
+  venue: NeurIPS 2026
   type: Analysis
   category: analysis-interpretability
   tags: [language, interpretability]
@@ -2305,7 +2304,7 @@
   added: '2026-10-03'
 
 - id: kirin2026-relational-preference-encoding
-  title: Relational Preference Encoding in Looped Transformer Internal States
+  title: Reading Human Preference from Looped Transformer Internal States
   authors: [Jan Kirin]
   date: '2026-04-10'
   venue: arXiv
