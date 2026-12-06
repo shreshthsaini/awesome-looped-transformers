@@ -1708,7 +1708,7 @@
   title: 'Déjà View: Looping Transformers for Multi-View 3D Reconstruction'
   authors: [Alessandro Burzio, Tobias Fischer, Sven Elflein, Qunjie Zhou, Riccardo de Lutio, et al.]
   date: '2026-05-28'
-  venue: arXiv
+  venue: NeurIPS 2026
   type: Method
   category: vision-multimodal
   tags: [vision, efficiency, test-time-compute]
