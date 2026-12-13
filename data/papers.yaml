@@ -785,7 +785,7 @@
   title: Training-Free Hidden-State Refinement for Flow-Matching Image Generators
   authors: [Yuanyi Yan, Xinzhe Rao, Canyu Shen, Yang Chen, Yunlu Chen, et al.]
   date: '2026-08-29'
-  venue: arXiv
+  venue: AAAI 2027
   type: Method
   category: diffusion-generative
   tags: [diffusion, vision, test-time-compute]
