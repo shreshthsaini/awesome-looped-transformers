@@ -2,6 +2,21 @@
 # Add papers through the "Add a paper" issue form, or edit by hand and run `make build`.
 # Field reference: CONTRIBUTING.md
 
+- id: zheng2026-breaking-kv-cache
+  title: Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents
+  authors: [Dehong Zheng, Tong Zhu, Yunkai Chai, Xiaoyang Chen, Zefeng He, et al.]
+  date: '2026-11-29'
+  venue: arXiv
+  type: Method
+  category: efficiency
+  tags: [language, efficiency]
+  arxiv: '2611.39694'
+  paper_url: https://arxiv.org/abs/2611.39694
+  code_url: https://github.com/ddshif/TALA
+  project_url: https://ddshif.github.io/TALA/
+  tldr: A looped Transformer shares one token-derived latent across all layers and passes, retaining a small contextual latent for each visit to compress the KV cache.
+  added: '2026-12-27'
+
 - id: marcotte2026-universal-interpolation-deep
   title: Universal interpolation for deep residual self-attention networks
   authors: [Sibylle Marcotte, Joan Bruna]
